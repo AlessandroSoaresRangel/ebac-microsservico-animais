@@ -6,10 +6,14 @@ import java.sql.Date;
 
 @Entity
 public class Animal {
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(nullable = false)
     private Integer id;
+
+    @Column(nullable = false)
+    private String tipo;
 
     @Column(nullable = false)
     private String nomeProvisorio;
